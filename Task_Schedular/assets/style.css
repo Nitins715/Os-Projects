@@ -1,0 +1,10 @@
+/* Custom Streamlit Styling */
+body {
+    background-color: #f8f9fa;
+}
+h1 {
+    color: #2a9d8f;
+}
+div[data-testid="stSidebar"] {
+    background-color: #e9ecef;
+}
